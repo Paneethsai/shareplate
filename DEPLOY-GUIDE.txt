@@ -1,0 +1,18 @@
+SharePlate — Quick Publish Guide (Free Hosting)
+===============================================
+
+OPTION 1: Netlify Drop (Fastest — 30 seconds)
+1. Unzip this folder so you see index.html.
+2. Open https://app.netlify.com/drop in your browser.
+3. Drag and drop the unzipped folder onto the page.
+4. Share your live link with neighbors in Ipuru Palem & Chirala!
+
+OPTION 2: GitHub Pages (Permanent Free Link)
+1. Create a new public repository on GitHub.
+2. Upload index.html from this zip.
+3. Open Settings -> Pages -> Branch: main -> Save.
+
+OPTIONAL: Live Multi-User Sync (So everyone sees each other's posts)
+1. Create a free Firebase project -> Build -> Realtime Database -> Create Database.
+2. Copy your Database URL (https://...-default-rtdb.firebaseio.com).
+3. Click "Publish & Download ZIP" in the SharePlate footer, paste your URL, click Save & Test Sync, then re-download.
